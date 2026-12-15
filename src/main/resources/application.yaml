@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: auth-app-backend
+  profiles:  #to switch between various phases of  the like production QA and development
+    active: dev
+
+server:
+  port: 8082
+
